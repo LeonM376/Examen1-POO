@@ -14,12 +14,12 @@ public class Curso{
     }
 
     public int getcreditos(){
-        return id;
+        return creditos;
     }
 
     public void setcreditos(int creditos){
         this.creditos=creditos;
     }
 
-    
+
 }

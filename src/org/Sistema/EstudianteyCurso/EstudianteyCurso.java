@@ -7,7 +7,7 @@ public class EstudianteyCurso{
 
     public EstudianteyCurso(){
         this.nombre="";
-        this.curso= 0;
+        this.curso= null;
     }
 
     public EstudianteyCurso(String nombre, Curso curso){
@@ -16,7 +16,7 @@ public class EstudianteyCurso{
     }
 
     public void getInfoEstudiante(String nombre, Curso curso){
-        if (curso = 0) {
+        if (curso == null) {
             System.out.println("Curso no asignado");
         }
         else{
@@ -45,5 +45,5 @@ public class EstudianteyCurso{
     public void setcurso(Curso curso){
         this.curso=curso;
     }
-    
+
 }
